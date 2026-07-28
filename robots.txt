@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://handbook-7ewty8.planetjp.online/sitemap.xml
